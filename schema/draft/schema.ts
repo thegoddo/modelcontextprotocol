@@ -2,6 +2,7 @@
 
 /**
  * @category Common Types
+ * @TJS-type ["string", "number", "boolean", "null", "object", "array"]
  */
 export type JSONValue =
   string | number | boolean | null | JSONObject | JSONArray;
