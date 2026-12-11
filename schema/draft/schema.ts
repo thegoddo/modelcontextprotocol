@@ -334,6 +334,9 @@ export interface ParseError extends Error {
  *
  * @see {@link https://www.jsonrpc.org/specification#error_object | JSON-RPC 2.0 Error Object}
  *
+ * @example Missing method
+ * {@includeCode ./examples/InvalidRequestError/missing-method.json}
+ *
  * @category Errors
  */
 export interface InvalidRequestError extends Error {
